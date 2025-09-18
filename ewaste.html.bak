@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E-Waste Awareness - Learn and Play</title>
+    <link rel="stylesheet" href="../GreenComputingGame/e-blocks.css">
+    <style>
+        body {
+            font-family: 'arial', arial, arial, arial, arial;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f9f4;
+            color: #2f4f2f;
+        }
+        header {
+            background-color: #3a7d44;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+        header h1 {
+            margin: 0;
+            font-size: 2.5em;
+        }
+        section {
+            padding: 40px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        section h2 {
+            color: #3a7d44;
+            border-bottom: 2px solid #a3c293;
+            padding-bottom: 10px;
+        }
+        .game-section {
+            background-color: #e6f2e6;
+            border-radius: 15px;
+            padding: 20px;
+            margin: 20px 0;
+        }
+        footer {
+            background-color: #3a7d44;
+            color: white;
+            text-align: center;
+            padding: 10px;
+            position: fixed;
+            width: 100%;
+            bottom: 0;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>E-Waste Awareness</h1>
+        <p>Learn about electronic waste and help the environment by playing our interactive game!</p>
+    </header>
+
+    <nav class="main-nav">
+        <ul>
+            <li><a href="#about">About E-Waste</a></li>
+            <li><a href="#importance">Importance</a></li>
+            <li><a href="#tips">Recycling Tips</a></li>
+            <li><a href="#mitigation">Mitigation</a></li>
+            <li><a href="#recycling">Recycling Process</a></li>
+            <li><a href="#reusing">Reusing Ideas</a></li>
+            <li><a href="#segregation">Segregation Guide</a></li>
+            <li><a href="#game">Play Game</a></li>
+        </ul>
+    </nav>
+
+    <section id="about">
+        <h2>What is E-Waste?</h2>
+        <p>E-waste, or electronic waste, refers to discarded electrical or electronic devices. It includes items like old computers, phones, TVs, and batteries. Improper disposal can harm the environment and human health due to toxic substances.</p>
+    </section>
+
+    <section id="importance">
+        <h2>Why is E-Waste Important?</h2>
+        <p>E-waste contains valuable materials that can be recycled, reducing the need for mining and conserving resources. However, if not handled properly, it can lead to pollution and health risks. Awareness and proper recycling are key to sustainable management.</p>
+        <div class="image-container">
+            <img src="images/e-waste-pollution.jpg" alt="E-Waste Pollution" />
+        </div>
+    </section>
+
+    <section id="tips">
+        <h2>Recycling Tips</h2>
+        <ul>
+            <li>Don't throw electronics in regular trash.</li>
+            <li>Find local e-waste recycling centers.</li>
+            <li>Donate or sell working devices.</li>
+            <li>Separate batteries and dispose of them safely.</li>
+        </ul>
+        <div class="image-container">
+            <img src="images/recycling-center.jpg" alt="Recycling Center" />
+        </div>
+    </section>
+
+    <section id="mitigation">
+        <h2>E-Waste Mitigation Strategies</h2>
+        <p>Mitigating e-waste involves reducing production, extending product life, and proper disposal. Key strategies include:</p>
+        <ul>
+            <li><strong>Design for Durability:</strong> Manufacturers should create longer-lasting products.</li>
+            <li><strong>Consumer Awareness:</strong> Educate on responsible consumption and disposal.</li>
+            <li><strong>Take-Back Programs:</strong> Encourage manufacturers to offer recycling services.</li>
+            <li><strong>Policy and Regulation:</strong> Implement laws for e-waste management.</li>
+        </ul>
+    </section>
+
+    <section id="recycling">
+        <h2>Recycling Process</h2>
+        <p>The recycling process for e-waste involves several steps to recover valuable materials:</p>
+        <ol>
+            <li><strong>Collection:</strong> Gather e-waste from various sources.</li>
+            <li><strong>Sorting:</strong> Separate different types of waste.</li>
+            <li><strong>Disassembly:</strong> Break down devices to extract components.</li>
+            <li><strong>Shredding:</strong> Crush materials for easier processing.</li>
+            <li><strong>Separation:</strong> Use methods to isolate metals, plastics, etc.</li>
+            <li><strong>Refining:</strong> Purify recovered materials for reuse.</li>
+        </ol>
+    </section>
+
+    <section id="reusing">
+        <h2>Reusing Ideas</h2>
+        <p>Reusing electronics can significantly reduce waste. Here are some ideas:</p>
+        <ul>
+            <li><strong>Donate:</strong> Give old devices to charities or schools.</li>
+            <li><strong>Repurpose:</strong> Use old laptops as media centers or routers.</li>
+            <li><strong>Upcycle:</strong> Turn components into art or new gadgets.</li>
+            <li><strong>Share:</strong> Lend devices to others instead of buying new.</li>
+        </ul>
+    </section>
+
+    <section id="segregation">
+        <h2>Segregation Guide</h2>
+        <p>Proper segregation ensures efficient recycling. Categorize your e-waste:</p>
+        <div class="segregation-grid">
+            <div class="seg-item">
+                <h3>🔄 Recyclables</h3>
+                <p>Metals, plastics, glass from electronics.</p>
+            </div>
+            <div class="seg-item">
+                <h3>🌱 Organics</h3>
+                <p>Biodegradable parts, though rare in e-waste.</p>
+            </div>
+            <div class="seg-item">
+                <h3>🗑️ Hazardous</h3>
+                <p>Batteries, mercury-containing items.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="game" class="game-section">
+        <h2>Play the E-Blocks Game</h2>
+        <p>Drag the e-waste blocks into the correct segregation bins. Score points for correct placements and learn about proper waste management!</p>
+        <div id="score">Score: 0</div>
+        <div id="health-container">
+            <label for="health">Health:</label>
+            <progress id="health" value="100" max="100"></progress>
+        </div>
+        <div id="game-area">
+            <div id="bins">
+                <div class="bin" data-type="recyclables">
+                    <h3>Recyclables</h3>
+                    <div class="bin-content"></div>
+                </div>
+                <div class="bin" data-type="organics">
+                    <h3>Organics</h3>
+                    <div class="bin-content"></div>
+                </div>
+                <div class="bin" data-type="trash">
+                    <h3>Trash</h3>
+                    <div class="bin-content"></div>
+                </div>
+            </div>
+            <div id="blocks">
+                <div class="block" data-type="recyclables" draggable="true">Plastic Bottle</div>
+                <div class="block" data-type="organics" draggable="true">Banana Peel</div>
+                <div class="block" data-type="trash" draggable="true">Candy Wrapper</div>
+                <div class="block" data-type="recyclables" draggable="true">Glass Jar</div>
+                <div class="block" data-type="organics" draggable="true">Apple Core</div>
+                <div class="block" data-type="trash" draggable="true">Plastic Bag</div>
+                <div class="block" data-type="recyclables" draggable="true">Newspaper</div>
+                <div class="block" data-type="organics" draggable="true">Eggshell</div>
+                <div class="block" data-type="trash" draggable="true">Styrofoam Cup</div>
+                <!-- Additional e-waste blocks -->
+                <div class="block" data-type="recyclables" draggable="true">Old Phone</div>
+                <div class="block" data-type="trash" draggable="true">Broken Battery</div>
+                <div class="block" data-type="recyclables" draggable="true">Computer Cable</div>
+                <div class="block" data-type="trash" draggable="true">Discarded Charger</div>
+                <div class="block" data-type="recyclables" draggable="true">Metal Can</div>
+                <div class="block" data-type="organics" draggable="true">Food Scraps</div>
+                <div class="block" data-type="trash" draggable="true">Plastic Wrapper</div>
+                <div class="block" data-type="recyclables" draggable="true">Cardboard Box</div>
+                <div class="block" data-type="organics" draggable="true">Vegetable Peels</div>
+                <div class="block" data-type="trash" draggable="true">Tissue Paper</div>
+                <div class="block" data-type="recyclables" draggable="true">Aluminum Foil</div>
+                <div class="block" data-type="trash" draggable="true">Disposable Cup</div>
+                <div class="block" data-type="recyclables" draggable="true">Glass Bottle</div>
+                <div class="block" data-type="organics" draggable="true">Coffee Grounds</div>
+                <div class="block" data-type="trash" draggable="true">Plastic Straw</div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2023 E-Waste Awareness. Learn, Recycle, Protect the Planet.</p>
+    </footer>
+
+    <script src="../GreenComputingGame/e-blocks.js"></script>
+</body>
+</html>

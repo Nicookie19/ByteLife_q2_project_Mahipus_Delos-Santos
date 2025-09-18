@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E-Blocks Game - Waste Segregation</title>
+    <link rel="stylesheet" href="e-blocks.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" integrity="sha512-9usAa10IRO0HhonpyAIVpjrylPvoDwiPUiKdWk5t3PyolY1cOd4DSE0Ga+ri4AuTroPR5aQvXU9xC6qOPnzFeg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+    <div class="game-container">
+        <div class="game-header">
+            <div style="display: flex; flex-direction: column; flex: 1;">
+                <h1>E-Blocks: Waste Segregation Game</h1>
+                <p style="font-size: 1.1em; color: #0B6623; margin-top: 5px;">
+                    Drag the waste blocks into the correct segregation bins. Score points for correct placements!
+                </p>
+            </div>
+            <div class="timer" style="flex-shrink: 0;">
+                <i class="fas fa-clock"></i> Time: <span id="timer">60s</span>
+            </div>
+        </div>
+
+        <div class="game-stats">
+            <div id="score"><i class="fas fa-star"></i> Score: 0</div>
+            <div id="health-container">
+                <label for="health"><i class="fas fa-heart"></i> Health:</label>
+                <progress id="health" value="100" max="100"></progress>
+            </div>
+        </div>
+        <div id="game-area">
+            <div id="bins">
+                <div class="bin" data-type="recyclables">
+                    <h3><i class="fas fa-recycle"></i> Recyclables</h3>
+                    <div class="bin-content"></div>
+                </div>
+                <div class="bin" data-type="organics">
+                    <h3><i class="fas fa-leaf"></i> Organics</h3>
+                    <div class="bin-content"></div>
+                </div>
+                <div class="bin" data-type="trash">
+                    <h3><i class="fas fa-trash-alt"></i> Trash</h3>
+                    <div class="bin-content"></div>
+                </div>
+            </div>
+            <div id="blocks">
+                <div class="block" id="block1" data-type="recyclables" draggable="true">Plastic Bottle</div>
+                <div class="block" id="block2" data-type="organics" draggable="true">Banana Peel</div>
+                <div class="block" id="block3" data-type="trash" draggable="true">Candy Wrapper</div>
+                <div class="block" id="block4" data-type="recyclables" draggable="true">Glass Jar</div>
+                <div class="block" id="block5" data-type="organics" draggable="true">Apple Core</div>
+                <div class="block" id="block6" data-type="trash" draggable="true">Plastic Bag</div>
+                <div class="block" id="block7" data-type="recyclables" draggable="true">Newspaper</div>
+                <div class="block" id="block8" data-type="organics" draggable="true">Eggshell</div>
+                <div class="block" id="block9" data-type="trash" draggable="true">Styrofoam Cup</div>
+                <!-- Additional e-waste blocks -->
+                <div class="block" id="block10" data-type="recyclables" draggable="true">Old Phone</div>
+                <div class="block" id="block11" data-type="trash" draggable="true">Broken Battery</div>
+                <div class="block" id="block12" data-type="recyclables" draggable="true">Computer Cable</div>
+                <div class="block" id="block13" data-type="trash" draggable="true">Discarded Charger</div>
+                <div class="block" id="block14" data-type="recyclables" draggable="true">Metal Can</div>
+                <div class="block" id="block15" data-type="organics" draggable="true">Food Scraps</div>
+                <div class="block" id="block16" data-type="trash" draggable="true">Plastic Wrapper</div>
+                <div class="block" id="block17" data-type="recyclables" draggable="true">Cardboard Box</div>
+                <div class="block" id="block18" data-type="organics" draggable="true">Vegetable Peels</div>
+                <div class="block" id="block19" data-type="trash" draggable="true">Tissue Paper</div>
+                <div class="block" id="block20" data-type="recyclables" draggable="true">Aluminum Foil</div>
+                <div class="block" id="block21" data-type="trash" draggable="true">Disposable Cup</div>
+                <div class="block" id="block22" data-type="recyclables" draggable="true">Glass Bottle</div>
+                <div class="block" id="block23" data-type="organics" draggable="true">Coffee Grounds</div>
+                <div class="block" id="block24" data-type="trash" draggable="true">Plastic Straw</div>
+            </div>
+        </div>
+        <button class="restart-btn" onclick="resetGame()"><i class="fas fa-redo"></i> Restart Game</button>
+    </div>
+
+    <div class="game-over" id="game-over">
+        <h2>Game Over!</h2>
+        <p>Final Score: <span id="final-score">0</span></p>
+        <button class="restart-btn" onclick="resetGame()"><i class="fas fa-play"></i> Play Again</button>
+    </div>
+
+    <button id="test-sound-btn">Test Sound</button>
+    <script src="e-blocks.js"></script>
+    <script>
+        document.getElementById('test-sound-btn').addEventListener('click', () => {
+            const correctSound = new Audio('correct.mp3');
+            correctSound.play().then(() => {
+                console.log('Test sound played successfully');
+            }).catch(e => {
+                console.warn('Test sound play failed:', e);
+            });
+        });
+
+        // Make the timer functional
+        let timeLeft = 60;
+        const timerElement = document.getElementById('timer');
+        const timerInterval = setInterval(() => {
+            if (timeLeft <= 0) {
+                clearInterval(timerInterval);
+                alert('Time is up! Game over.');
+                // Optionally, trigger game over logic here
+            } else {
+                timeLeft--;
+                timerElement.textContent = timeLeft;
+            }
+        }, 1000);
+    </script>
+    <footer>
+        <p>&copy; 2023 ByteLife E-Blocks Game. Play, Learn, and Protect the Planet.</p>
+    </footer>
+</body>
+</html>
